@@ -3,15 +3,15 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover,interactive-widget=resizes-content">
-<title>GLOBALGEN — Orçamento v6.12.0</title>
+<title>GLOBALGEN — Orçamento v6.13.0</title>
 <meta name="application-name" content="GBG Orçamentos">
 <meta name="apple-mobile-web-app-title" content="GBG Orçamentos">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="theme-color" content="#199198">
-<link rel="apple-touch-icon" sizes="180x180" href="./icons/gbg-orcamentos-180.png?v=6.12.0">
-<link rel="manifest" href="./orcamento.webmanifest?v=6.12.0">
+<link rel="apple-touch-icon" sizes="180x180" href="./icons/gbg-orcamentos-180.png?v=6.13.0">
+<link rel="manifest" href="./orcamento.webmanifest?v=6.13.0">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <script>window.__firebaseCdnFalhou=false;</script>
 <script defer src="https://www.gstatic.com/firebasejs/10.7.1/firebase-app-compat.js" onerror="window.__firebaseCdnFalhou=true"></script>
@@ -489,7 +489,7 @@ body[data-step="kit"] .sc-desc span{font-size:11px!important;margin-left:8px!imp
 <button class="a-btn" style="background:#edf4ef;color:var(--deep);border:1px solid #bed2c5;margin:6px 0" type="button" id="a-verify-email" hidden onclick="enviarConfirmacaoEmail()">Enviar e-mail de confirmação</button>
     <button class="a-btn" id="a-login-btn" onclick="doLogin()">Entrar</button>
     <button class="a-link" onclick="showPrimAcesso()">Primeiro acesso</button>
-    <div class="app-version">Orçamento GBG · versão 6.12.0</div>
+    <div class="app-version">Orçamento GBG · versão 6.13.0</div>
   </div>
   <!-- PRIMEIRO ACESSO -->
   <div id="a-prim" class="a-box" style="display:none">
@@ -503,7 +503,7 @@ body[data-step="kit"] .sc-desc span{font-size:11px!important;margin-left:8px!imp
     <div class="a-ok" id="a-prim-ok"></div>
     <button class="a-btn" id="a-prim-btn" onclick="doFirstAccess()">Buscar e enviar link</button>
     <button class="a-link" onclick="showLogin()">← Voltar para login</button>
-    <div class="app-version">Orçamento GBG · versão 6.12.0</div>
+    <div class="app-version">Orçamento GBG · versão 6.13.0</div>
   </div>
 </div>
 <div id="gbg-home" class="no-print" hidden>
@@ -554,6 +554,7 @@ body[data-step="kit"] .sc-desc span{font-size:11px!important;margin-left:8px!imp
   </div>
 </div>
 <script defer src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js" integrity="sha512-GsLlZN/3F2ErC5ifS5QtgpiJtWd43JWSuIgh7mbzZ8zBps+dvLusV+eNQATqgA/HdeKFVgA5v3S/cIrLF7QnIg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<script src="customer-document.js"></script>
 <script>
 const GLOBALGEN_LOGO='data:image/webp;base64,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';
 // ════════════════════════════════════════════════════════════
@@ -792,7 +793,7 @@ const APLIC_CODES=['CM10A001','CM10A023'];
 // ════ ESTADO ════
 const S={
   clienteDoc:'',clienteTipo:'',clienteNome:'',clienteNomeFantasia:'',clienteFonte:'',clienteMunicipio:'',clienteUF:'',
-  cadastroClienteId:'',clienteCadastroStatus:'',clienteSincronizadoEm:null,_revision:null,
+  cadastroClienteId:'',clienteCadastroStatus:'',clienteSincronizadoEm:null,_revision:null,_clientePendenciaAtiva:false,_clientePendenciaMotivo:'',
   tipo:null,kit:null,mod:null,varEcg:null,varInd:null,varMax:null,
   prot:0,bonifAplic:{},vac:'sim',vacF:null,vacD:0,
   av:{},preco:'campanha',pag:null,obs:'',
@@ -996,7 +997,7 @@ async function goNext(){
   if(!canNext())return;
   if(sid==='cliente'&&await verificarPendenciasUsuario())return;
   const ss=getSteps();const i=ss.indexOf(sid);
-  if(i<ss.length-1){const next=ss[i+1];if(next==='variantes'){if(!S.varInd)S.varInd='50ml';if(!S.varMax)S.varMax='50ml';}if(sid==='cliente'&&digits(S.clienteDoc)){if(!S._sessionId)S._sessionId=gerarSessionId();iniciarLookupSenior();}sid=next;render();}
+  if(i<ss.length-1){const next=ss[i+1];if(next==='variantes'){if(!S.varInd)S.varInd='50ml';if(!S.varMax)S.varMax='50ml';}if(sid==='cliente'&&customerDoc(S.clienteDoc)){if(!S._sessionId)S._sessionId=gerarSessionId();iniciarLookupSenior();}sid=next;render();}
 }
 function goBack(){const ss=getSteps();const i=ss.indexOf(sid);if(i>0){sid=ss[i-1];render();}}
 function updNav(){const b=document.querySelector('.btn-nxt');if(b)b.classList.toggle('off',!canNext());}
@@ -1045,11 +1046,11 @@ function vsec(lbl,items,sel,field){
 const TOP_NAV_STEPS=[];
 function renderStep(){
   if(sid==='cliente'){
-    const isCpf=digits(S.clienteDoc).length===11;
+    const isCpf=customerDoc(S.clienteDoc).length===11;
     return`<div class="client-box">
       <label class="doc-label" for="cliente-doc">CNPJ ou CPF</label>
       <div class="doc-row">
-        <input class="doc-input" id="cliente-doc" inputmode="numeric" autocomplete="off" maxlength="18" placeholder="00.000.000/0000-00"
+        <input class="doc-input" id="cliente-doc" inputmode="text" autocapitalize="characters" autocomplete="off" maxlength="18" placeholder="00.000.000/0000-00"
           value="${esc(formatDoc(S.clienteDoc))}" oninput="clienteDocInput(this)">
       </div>
       <div class="lookup-status ${S.clienteCadastroStatus==='bloqueado'||S.clienteCadastroStatus==='indisponivel'?'err':S.clienteCadastroStatus==='aprovado'?'ok':''}" id="lookup-status">${clienteStatusTexto()}</div>
@@ -1389,11 +1390,12 @@ function setVac(v){S.vac=v;if(v==='nao'){S.vacF=null;S.vacD=0;}render();}
 function sv(f,v){S[f]=v;if(f==='vacF')S.vac='sim';render();}
 function digits(v){return String(v||'').replace(/\D/g,'')}
 function esc(v){return String(v||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
-function formatDoc(v){const d=digits(v);if(d.length===11)return d.replace(/(\d{3})(\d{3})(\d{3})(\d{2})/,'$1.$2.$3-$4');if(d.length===14)return d.replace(/(\d{2})(\d{3})(\d{3})(\d{4})(\d{2})/,'$1.$2.$3/$4-$5');return d}
+function customerDoc(v){return GBGCustomerDocument.normalize(v)}
+function formatDoc(v){return GBGCustomerDocument.format(v)}
 function validaDV(d,tamanho){if(d.length!==tamanho||/^(\d)\1+$/.test(d))return false;const base=tamanho===11?9:12;const calc=n=>{let soma=0,peso=n===9?10:(n===10?11:(n===12?5:6));for(let i=0;i<n;i++){soma+=(+d[i])*peso--;if(peso===1)peso=9}const r=(soma*10)%11;return r===10?0:r};return +d[base]===calc(base)&&+d[base+1]===calc(base+1)}
-function validarDocumento(v){const d=digits(v);return d.length===11?validaDV(d,11):d.length===14?validaDV(d,14):false}
+function validarDocumento(v){return GBGCustomerDocument.valid(v)}
 function manualNameHtml(){return`<div class="manual-name"><label class="doc-label" for="cliente-nome">Nome completo</label><input id="cliente-nome" maxlength="150" placeholder="Digite o nome do cliente" value="${esc(S.clienteNome)}" oninput="S.clienteNome=this.value.trimStart();S.clienteFonte='informado';updNav()"></div>`}
-function clienteResultHtml(){return`<div class="client-found"><small>${S.clienteFonte==='cnpj-publico'?'CNPJ localizado':'Cliente identificado'}</small>${digits(S.clienteDoc).length===14?`<div>Razão Social: <strong>${esc(S.clienteNome)}</strong></div><label class="doc-label" for="cliente-fantasia">Nome Fantasia (opcional)</label><input id="cliente-fantasia" maxlength="150" value="${esc(S.clienteNomeFantasia||'')}" placeholder="Não informado" oninput="S.clienteNomeFantasia=this.value.trimStart()">`:`<div>Nome completo: <strong>${esc(S.clienteNome)}</strong></div>${S.cadastroClienteId?`<div>Nome Fantasia / Apelido: <strong>${esc(S.clienteNomeFantasia||'Não informado')}</strong></div>`:''}`}${S.clienteMunicipio?`<br><span style="font-size:11.5px;color:var(--mt)">${esc(S.clienteMunicipio)} / ${esc(S.clienteUF)}</span>`:''}</div>`;}
+function clienteResultHtml(){return`<div class="client-found"><small>${S.clienteFonte==='cnpj-publico'?'CNPJ localizado':'Cliente identificado'}</small>${customerDoc(S.clienteDoc).length===14?`<div>Razão Social: <strong>${esc(S.clienteNome)}</strong></div><label class="doc-label" for="cliente-fantasia">Nome Fantasia (opcional)</label><input id="cliente-fantasia" maxlength="150" value="${esc(S.clienteNomeFantasia||'')}" placeholder="Não informado" oninput="S.clienteNomeFantasia=this.value.trimStart()">`:`<div>Nome completo: <strong>${esc(S.clienteNome)}</strong></div>${S.cadastroClienteId?`<div>Nome Fantasia / Apelido: <strong>${esc(S.clienteNomeFantasia||'Não informado')}</strong></div>`:''}`}${S.clienteMunicipio?`<br><span style="font-size:11.5px;color:var(--mt)">${esc(S.clienteMunicipio)} / ${esc(S.clienteUF)}</span>`:''}</div>`;}
 const CLIENTE_BLOQUEADO='Cliente indisponível para novos orçamentos. Entre em contato com o Departamento Comercial da GLOBALGEN.';
 let cadastrosEncontrados=[];
 function clienteStatusTexto(){
@@ -1401,9 +1403,9 @@ function clienteStatusTexto(){
   if(S.clienteCadastroStatus==='consultando')return 'Consultando o cadastro do cliente…';
   if(S.clienteCadastroStatus==='selecionar')return 'Há mais de um cadastro para este documento. Selecione o código do cliente.';
   if(S.clienteCadastroStatus==='indisponivel')return 'Cadastro temporariamente indisponível. Aguarde a sincronização ou tente novamente.';
-  if(S.clienteCadastroStatus==='nao_verificado'&&digits(S.clienteDoc).length===11)return 'CPF não encontrado no cadastro sincronizado. Informe o nome manualmente.';
-  if(S.clienteCadastroStatus==='aprovado')return 'Cadastro '+(cadastrosEncontrados.find(c=>String(c.cadastroId)===String(S.cadastroClienteId))?.codigoCliente||S.cadastroClienteId)+' confirmado no Firebase.';
-  return S.clienteNome?'Dados do cliente confirmados.':'Informe os 11 dígitos do CPF ou os 14 dígitos do CNPJ.';
+  if(S.clienteCadastroStatus==='nao_verificado'&&customerDoc(S.clienteDoc).length===11)return 'CPF não encontrado no cadastro sincronizado. Informe o nome manualmente.';
+  if(S.clienteCadastroStatus==='aprovado')return 'Cadastro '+(cadastrosEncontrados.find(c=>String(c.cadastroId)===String(S.cadastroClienteId))?.codigoCliente||S.cadastroClienteId)+' confirmado no cadastro.';
+  return S.clienteNome?'Dados do cliente confirmados.':'Informe o CPF ou CNPJ completo, incluindo letras quando houver.';
 }
 function clienteEscolhasHtml(){
   return '<label class="doc-label" for="cliente-cadastro">Cadastro do cliente</label><select class="doc-input" id="cliente-cadastro" onchange="selecionarCadastroCliente(this.value)"><option value="">Selecione o cadastro</option>'+
@@ -1417,7 +1419,7 @@ function aplicarEscolhaCliente(c){
   S.cadastroClienteId=String(c.cadastroId||'');
   S.clienteNome=c.nome||'';S.clienteNomeFantasia=c.nomeFantasia||'';
   S.clienteMunicipio=c.cidade||'';S.clienteUF=c.uf||'';
-  S.clienteFonte='firebase';S.clienteSincronizadoEm=c.sincronizadoEmUtc||null;
+  S.clienteFonte='cadastro';S.clienteSincronizadoEm=c.sincronizadoEmUtc||null;
   S.clienteCadastroStatus=c.disponivel?'aprovado':'bloqueado';
   S._seniorLookup={status:c.representante?'ok':'error',codCli:c.representante?c.codigoCliente:'',
     codRep:c.representante||'',nomeRep:c.nomeRepresentante||'',codSup:c.supervisor||'',
@@ -1425,7 +1427,7 @@ function aplicarEscolhaCliente(c){
   const resultado=document.getElementById('cliente-result'),status=document.getElementById('lookup-status');
   if(resultado)resultado.innerHTML=(cadastrosEncontrados.length>1?clienteEscolhasHtml():'')+clienteResultHtml();
   if(status){status.className='lookup-status '+(c.disponivel?'ok':'err');
-    status.textContent=c.disponivel?'Cadastro '+c.codigoCliente+' confirmado no Firebase.':CLIENTE_BLOQUEADO;}
+    status.textContent=c.disponivel?'Cadastro '+c.codigoCliente+' confirmado no cadastro.':CLIENTE_BLOQUEADO;}
   updNav();
 }
 function selecionarCadastroCliente(codigo){
@@ -1443,7 +1445,7 @@ async function consultarCnpjPublico(documento) {
   return {nome, fantasia:String(dados.nome_fantasia || '').trim(), municipio:String(dados.municipio || '').trim(), uf:String(dados.uf || '').trim()};
 }
 function clienteDocInput(el) {
-  const doc = digits(el.value).slice(0,14);
+  const doc = customerDoc(el.value);
   el.value = formatDoc(doc);
   S.clienteDoc = doc;
   S.clienteTipo = doc.length === 14 ? 'CNPJ' : doc.length === 11 ? 'CPF' : '';
@@ -1467,13 +1469,13 @@ function clienteDocInput(el) {
   updNav();
 }
 async function consultarCliente(versao = clienteBuscaVersao) {
-  const doc = digits(S.clienteDoc);
+  const doc = customerDoc(S.clienteDoc);
   if (!validarDocumento(doc)) return;
   const status = document.getElementById('lookup-status');
   const resultado = document.getElementById('cliente-result');
   try {
     const encontrados=await buscarClienteNoCadastro(doc);
-    if (versao !== clienteBuscaVersao || digits(S.clienteDoc) !== doc) return;
+    if (versao !== clienteBuscaVersao || customerDoc(S.clienteDoc) !== doc) return;
     cadastrosEncontrados=encontrados;
     if(encontrados.length>1){
       S.clienteCadastroStatus='selecionar';
@@ -1489,7 +1491,7 @@ async function consultarCliente(versao = clienteBuscaVersao) {
       updNav();return;
     }
     const dados=await consultarCnpjPublico(doc);
-    if (versao !== clienteBuscaVersao || digits(S.clienteDoc) !== doc) return;
+    if (versao !== clienteBuscaVersao || customerDoc(S.clienteDoc) !== doc) return;
     S.clienteNome = dados.nome;
     S.clienteNomeFantasia = dados.fantasia;
     S.clienteMunicipio = dados.municipio;
@@ -1498,7 +1500,7 @@ async function consultarCliente(versao = clienteBuscaVersao) {
     if (status) { status.className = 'lookup-status ok'; status.textContent = 'CNPJ localizado com sucesso.'; }
     if (resultado) resultado.innerHTML = clienteResultHtml();
   } catch (_) {
-    if (versao !== clienteBuscaVersao || digits(S.clienteDoc) !== doc) return;
+    if (versao !== clienteBuscaVersao || customerDoc(S.clienteDoc) !== doc) return;
     if(S.clienteCadastroStatus!=='nao_verificado'){
       S.clienteCadastroStatus='indisponivel';
       if(status){status.className='lookup-status err';status.textContent='Cadastro temporariamente indisponível. Aguarde a sincronização ou tente novamente.';}
@@ -1857,7 +1859,7 @@ async function carregarCondicoesPagamento(forcar=false){
 function pedidoApiV5(numInt,type,codCpg,prods,codCli,codRep){
   return{
     internalNumber:String(numInt),type,customerCode:String(codCli||''),
-    customerDocument:digits(S.clienteDoc)||'',representativeCode:String(codRep||''),
+    customerDocument:customerDoc(S.clienteDoc)||'',representativeCode:String(codRep||''),
     paymentCondition:Number(codCpg)||15,paymentConditionCode:String(codCpg),observation:String(S.obs||'').slice(0,2000),budgetSessionId:S._sessionId,
     products:prods.map(p=>({code:String(p.code),quantity:Number(p.qty),price:Number(p.preco)}))
   };
@@ -1903,6 +1905,7 @@ function renderSeniorLookupField(field){
 }
 function podeEnviarSenior(){
   const lk=S._seniorLookup||{},u=_authUser;
+  if(S._clientePendenciaAtiva)return false;
   if(!u||lk.status!=='ok'||!lk.codCli||!String(lk.codRep||'').replace(/^0+/,''))return false;
   return u.isAdmin||['SUB','GER'].includes(String(u.catRep||'').toUpperCase());
 }
@@ -1956,7 +1959,7 @@ function parseSimularResponse(xmlText){
 // ════ SALVAR ORÇAMENTO NO FIREBASE ════
 function gerarSessionId(){
   const ts=Date.now().toString(36).toUpperCase();
-  const fp=(digits(S.clienteDoc)||'0000').slice(0,4);
+  const fp=(customerDoc(S.clienteDoc)||'0000').slice(0,4);
   const rand=Math.random().toString(36).slice(2,6).toUpperCase();
   return`${ts}-${fp}-${rand}`;
 }
@@ -2037,7 +2040,7 @@ async function saveOrcamento(){
       bonifAplic:Object.entries(S.bonifAplic).filter(([,q])=>q>0).map(([code,qty])=>({code,nome:PROD_NOME[code]||code,qty,preco:PRECOS[S.preco][code]||0,valor:qty*(PRECOS[S.preco][code]||0)})),
       obs:S.obs||''
     };
-       doc.versaoOrcamento='6.12.0';
+       doc.versaoOrcamento='6.13.0';
        doc.versaoTabelaPrecos=PRICE_VERSION;
        doc.versaoBonificacao=BONUS_VERSION;
        doc.bonificacaoManualV61=!!S._bonusLocked;
@@ -2094,7 +2097,8 @@ function statusVisualEstadoAtual(){return statusVisualOrcamento({status:S._statu
 function carregarOrcamentoNoEstado(docId,data){
   cadastrosEncontrados=[];
   Object.assign(S,{
-    clienteDoc:digits(data.clienteDoc||''),clienteNome:data.clienteNome||'',clienteNomeFantasia:data.clienteNomeFantasia||'',clienteTipo:data.clienteTipo||'',clienteMunicipio:data.clienteMunicipio||'',clienteUF:data.clienteUF||'',
+    clienteDoc:customerDoc(data.clienteDoc||''),clienteNome:data.clienteNome||'',clienteNomeFantasia:data.clienteNomeFantasia||'',clienteTipo:data.clienteTipo||'',clienteMunicipio:data.clienteMunicipio||'',clienteUF:data.clienteUF||'',
+    _clientePendenciaAtiva:data.clientePendenciaAtiva===true,_clientePendenciaMotivo:data.clientePendenciaMotivo||'',
     cadastroClienteId:data.cadastroClienteId||'',clienteCadastroStatus:data.clienteCadastroStatus||'',_revision:Number(data.revisaoOrcamento||0),
     tipo:data.tipo||null,kit:data.kitId||null,
     prot:data.nProt||0,preco:data.preco||'campanha',obs:data.obs||'',
@@ -2138,7 +2142,6 @@ async function recuperarOrcamento(){
     if(!usuarioPodeAcessarOrcamento(_authUser,data))throw new Error('Sem permissão para este orçamento.');
     const status=data.status||'Aberto';
     if(status==='Finalizado'){el.style.color='var(--rd)';el.textContent='🔒 Este orçamento já foi finalizado e não pode ser alterado.';return;}
-    if(status==='Cancelado'){el.style.color='var(--rd)';el.textContent='❌ Este orçamento foi cancelado.';return;}
     await carregarTabelaPrecos(data.versaoTabelaPrecos||'legacy-v61');
     await carregarBonificacoes(data.versaoBonificacao||'legacy-bonif-v61');
     carregarOrcamentoNoEstado(docId,data);
@@ -2146,6 +2149,7 @@ async function recuperarOrcamento(){
   }catch(e){el.style.color='var(--rd)';el.textContent='❌ Erro: '+e.message;}
 }
 function iniciarEdicaoOrcamento(){
+  if(S._clientePendenciaAtiva){alert(S._clientePendenciaMotivo+'. Edição bloqueada. Consulte as pendências de clientes.');return;}
   if(!S._modoRecuperado||S._statusOrc!=='Aberto'||!S._modeloNovo)return;
   S._editandoRecuperado=true;
   if(!S._faturamentoVinculado)S.savedLines=null;
@@ -2213,7 +2217,7 @@ async function novoOrcamento(){
   // Resetar estado completo e gerar novo sessionId
   Object.assign(S,{
     clienteDoc:'',clienteTipo:'',clienteNome:'',clienteNomeFantasia:'',clienteFonte:'',clienteMunicipio:'',clienteUF:'',
-    cadastroClienteId:'',clienteCadastroStatus:'',clienteSincronizadoEm:null,_revision:null,
+    cadastroClienteId:'',clienteCadastroStatus:'',clienteSincronizadoEm:null,_revision:null,_clientePendenciaAtiva:false,_clientePendenciaMotivo:'',
     tipo:null,kit:null,mod:null,varEcg:null,varInd:null,varMax:null,
     prot:0,bonifAplic:{},vac:'sim',vacF:null,vacD:0,
     av:{},preco:'campanha',pag:null,obs:'',
@@ -2499,7 +2503,7 @@ async function consultarPendenciasUsuario(){
   const agora=new Date();const lista=[];
   docs.forEach(doc=>{
     const o={id:doc.id,...doc.data()};
-    if(possuiNfValidaVinculada(o))return;
+    if(possuiNfValidaVinculada(o)||o.clientePendenciaAtiva)return;
     const papel=classificarUsuarioNoOrcamento(_authUser,o);if(!papel)return;
     const prazo=prazoAtualPendencia(o);if(!prazo||agora.getTime()<=prazo.getTime())return;
     if(papel.categoria==='nao_bloqueado'){
@@ -2648,7 +2652,7 @@ if(document.readyState==='loading'){
 </script>
 <script>
 // Orçamento GBG v6.0.0 — interpretação por voz. O áudio não é salvo no navegador.
-const VOICE_APP_VERSION = '6.12.0';
+const VOICE_APP_VERSION = '6.13.0';
 let voiceRecorder = null;
 let voiceStream = null;
 let voiceChunks = [];
@@ -2696,7 +2700,7 @@ function voiceCurrentState() {
 async function abrirVoz() {
   if (S._modoRecuperado) { alert('Inicie um novo orçamento para usar a voz.'); return; }
   if (await verificarPendenciasUsuario()) return;
-  voiceClientId = digits(S.clienteDoc);
+  voiceClientId = customerDoc(S.clienteDoc);
   voiceResult = null;
   voiceClientProposal = null;
   voiceClientConfirmed = false;
@@ -2739,7 +2743,7 @@ function voiceRelease(event) {
   else if (voiceStarting) voiceStatus('Soltou antes do microfone ficar pronto. Mantenha pressionado novamente.');
 }
 async function iniciarGravacaoVoz() {
-  if (!voiceElement('voice-modal').hidden && voiceClientId !== digits(S.clienteDoc)) {
+  if (!voiceElement('voice-modal').hidden && voiceClientId !== customerDoc(S.clienteDoc)) {
     voiceStatus('O cliente foi alterado. Feche e abra a gravação novamente.', true); return;
   }
   if (!navigator.mediaDevices?.getUserMedia || typeof MediaRecorder === 'undefined') {
@@ -2797,7 +2801,7 @@ function pararGravacaoVoz() {
 async function enviarAudioVoz(blob, duration) {
   if (!blob.size || duration < 0.1) { voiceStatus('Áudio vazio. Grave novamente.', true); return; }
   if (blob.size > 8_388_608) { voiceStatus('O áudio excedeu 8 MB. Grave uma mensagem mais curta.', true); return; }
-  if (voiceClientId !== digits(S.clienteDoc)) { voiceStatus('O cliente foi alterado. Grave novamente.', true); return; }
+  if (voiceClientId !== customerDoc(S.clienteDoc)) { voiceStatus('O cliente foi alterado. Grave novamente.', true); return; }
   const extension = blob.type === 'audio/mp4' ? 'm4a' : 'webm';
   const data = new FormData();
   data.append('audio', blob, `orcamento.${extension}`);
@@ -2881,7 +2885,7 @@ function mostrarRevisaoVoz(result) {
   voiceButtons();
 }
 function aplicarRascunhoVoz() {
-  if (!voiceResult || voiceClientId !== digits(S.clienteDoc) || S._modoRecuperado) {
+  if (!voiceResult || voiceClientId !== customerDoc(S.clienteDoc) || S._modoRecuperado) {
     voiceStatus('O cliente ou o orçamento mudou. Grave novamente.', true); return;
   }
   if (voiceClientProposal?.document && !voiceClientConfirmed) {
@@ -2937,7 +2941,7 @@ function mostrarEditorCliente(id, proposta) {
   root.innerHTML = `<h3>Conferência do cliente</h3>
     <p class="voice-help">Confira cada dígito reconhecido. CPF e CNPJ serão consultados no cadastro sincronizado.</p>
     <label class="doc-label" for="${id}-doc">CPF ou CNPJ</label>
-    <input class="doc-input" id="${id}-doc" inputmode="numeric" maxlength="18" value="${esc(formatDoc(proposta.document))}" oninput="clienteEdicaoDocumento(this)">
+    <input class="doc-input" id="${id}-doc" inputmode="text" autocapitalize="characters" maxlength="18" value="${esc(formatDoc(proposta.document))}" oninput="clienteEdicaoDocumento(this)">
     <label class="doc-label" for="${id}-name">Nome / Razão Social</label>
     <input class="doc-input" id="${id}-name" maxlength="150" value="${esc(proposta.name)}" ${proposta.document.length===11&&proposta.cadastroId?'readonly':''} oninput="clienteEdicaoNome(this)">
     <div id="${id}-fantasia-field" ${proposta.document.length===14||proposta.document.length===11&&proposta.cadastroId?'':'hidden'}><label class="doc-label" id="${id}-fantasia-label" for="${id}-fantasia">${proposta.document.length===11?'Nome Fantasia / Apelido':'Nome Fantasia (opcional)'}</label>
@@ -2982,7 +2986,7 @@ function selecionarCadastroEditor(codigo){
   if(!c)return;
   proposta.cadastroId=c.cadastroId;proposta.statusCadastro=c.disponivel?'aprovado':'bloqueado';
   proposta.name=c.nome;proposta.fantasia=c.nomeFantasia;proposta.municipio=c.cidade;proposta.uf=c.uf;
-  proposta.fonte='firebase';proposta.escolha=c;
+  proposta.fonte='cadastro';proposta.escolha=c;
   const id=clienteEditorAtivo;
   const cpf=proposta.document.length===11;
   const nameInput=voiceElement(id+'-name');nameInput.value=c.nome;nameInput.readOnly=cpf;
@@ -3017,7 +3021,7 @@ function agendarConsultaCliente(id, proposta) {
         const fantasia=voiceElement(id+'-fantasia');if(fantasia){fantasia.value='';fantasia.readOnly=false;}
         voiceElement(id+'-fantasia-field').hidden=true;
         proposta.fantasia='';
-        voiceElement(id+'-status').textContent='CPF não encontrado no Firebase. Informe somente o nome manualmente.';
+        voiceElement(id+'-status').textContent='CPF não encontrado no cadastro. Informe somente o nome manualmente.';
         return;
       }
       const dados=await consultarCnpjPublico(doc);
@@ -3072,7 +3076,7 @@ function aplicarClienteProposto(proposta) {
   else S._seniorLookup = {status:null,codCli:'',codRep:'',nomeRep:'',codSup:'',nomeSup:'',codFuncionario:'',error:''};
 }
 function abrirClienteResumo() {
-  const proposta = {document:digits(S.clienteDoc), name:S.clienteNome || '', fantasia:S.clienteNomeFantasia||'', municipio:S.clienteMunicipio || '', uf:S.clienteUF || '', fonte:S.clienteFonte || '', consultando:false};
+  const proposta = {document:customerDoc(S.clienteDoc), name:S.clienteNome || '', fantasia:S.clienteNomeFantasia||'', municipio:S.clienteMunicipio || '', uf:S.clienteUF || '', fonte:S.clienteFonte || '', consultando:false};
   voiceElement('summary-client-modal').hidden = false;
   mostrarEditorCliente('summary-client-editor', proposta);
   if (validarDocumento(proposta.document))
@@ -3414,10 +3418,10 @@ renderStep=function(){
     const original=v6OldRenderStep();const begin=original.indexOf('<div class="res-kit">');const end=original.indexOf('<!-- Observações -->');
     if(begin<0||end<begin)return original;
     const T=calcOrder(),pg=getPagamentoSelecionado();if(!T)return original;
-    const editButton=S._modoRecuperado&&!S._editandoRecuperado&&S._statusOrc==='Aberto'&&S._modeloNovo
+    const editButton=S._modoRecuperado&&!S._editandoRecuperado&&S._statusOrc==='Aberto'&&S._modeloNovo&&!S._clientePendenciaAtiva
       ?`<button class="v6-edit-button" onclick="iniciarEdicaoOrcamento()">✏️ ${S._faturamentoVinculado?'Editar observações':'Editar orçamento'}</button>`:'';
     const sections=S._editandoRecuperado&&S._faturamentoVinculado?'<p>NF vinculada: somente as observações podem ser alteradas.</p>':S._editandoRecuperado?`<div class="voice-actions"><button onclick="goToStep('bonifAplic')">Aplicadores</button><button onclick="goToStep('vac')">Vacinas</button><button onclick="goToStep('avulsos')">Itens avulsos</button><button onclick="goToStep('preco')">Tabela</button><button onclick="goToStep('pag')">Pagamento</button></div>`:'';
-    const sum=`${S._statusOrc?`<div class="res-sec">${statusBadge(S._statusOrc)} ${esc(S._substatusOrc||'')}${S._faturamentoConferido?' · Conferido pelo usuário':''}</div>`:''}${editButton}${sections}${v6ProtocolCards(T.protocols,!S._faturamentoVinculado)}${v6RowsHtml(T)}
+    const sum=`${S._clientePendenciaAtiva?`<div class="lookup-status err">${esc(S._clientePendenciaMotivo)}. Edição e envio bloqueados. Consulte as pendências de clientes.</div>`:''}${S._statusOrc?`<div class="res-sec">${statusBadge(S._statusOrc)} ${esc(S._substatusOrc||'')}${S._faturamentoConferido?' · Conferido pelo usuário':''}</div>`:''}${editButton}${sections}${v6ProtocolCards(T.protocols,!S._faturamentoVinculado)}${v6RowsHtml(T)}
       <div class="res-sec"><div class="res-shdr">Condições</div><div class="res-row"><span class="res-rl">Tabela de preços</span><span class="res-rv">${esc(nomeTabelaSelecionada())}</span></div><div class="res-row"><span class="res-rl">Pagamento</span><span class="res-rv">${pg?esc(pg.lbl):'Pendente'}</span></div></div>
       <div class="res-sec"><div class="res-shdr">Totais</div><div class="res-row"><span class="res-rl">Total Pedido</span><span class="res-rv">${fmt(T.totalPedido)}</span></div><div class="res-row"><span class="res-rl">🎁 (−) Bonificação</span><span class="res-rv neg">− ${fmt(T.totalBonif)}</span></div></div>
       <div class="res-total-box"><span class="res-tl">Total Final</span><span class="res-tv">${fmt(T.totalFinal)}</span></div>
@@ -3613,7 +3617,7 @@ mostrarRevisaoVoz=function(result){
     voiceStatus('A fala misturou tipos de gado. Confira e corrija os kits na próxima janela antes de continuar.',true);
 };
 aplicarRascunhoVoz=function(){
-  if(!voiceResult||voiceClientId!==digits(S.clienteDoc)||S._modoRecuperado){voiceStatus('O cliente ou orçamento mudou. Grave novamente.',true);return;}
+  if(!voiceResult||voiceClientId!==customerDoc(S.clienteDoc)||S._modoRecuperado){voiceStatus('O cliente ou orçamento mudou. Grave novamente.',true);return;}
   if(voiceClientProposal?.document&&!voiceClientConfirmed){voiceStatus('Confirme visualmente o CPF ou CNPJ.',true);return;}
   if(!voiceAmbiguitiesReviewed&&!confirm('O áudio contém pontos ambíguos. Confira os protocolos e complete os campos na próxima janela. Continuar?'))return;
   if(S.manualLines&&!v6DiscardManualOnStructureChange())return;
@@ -3979,8 +3983,8 @@ function createGbgBoletoView(config){
     }
   }
   async function load(more=false){
-    const raw=overlay.querySelector('[data-cliente]').value.trim(),digits=raw.replace(/\D/g,''),title=overlay.querySelector('[data-titulo]').value.trim(),nf=overlay.querySelector('[data-nota]').value.trim();
-    if(!(/^\d{1,9}$/.test(raw)&&Number(raw)>0)&&!(/^[\d./\s-]+$/.test(raw)&&[11,14].includes(digits.length))){status('Informe CPF/CNPJ ou Código ERP.',true);return;}
+    const raw=overlay.querySelector('[data-cliente]').value.trim(),digits=GBGCustomerDocument.normalize(raw),title=overlay.querySelector('[data-titulo]').value.trim(),nf=overlay.querySelector('[data-nota]').value.trim();
+    if(!(/^\d{1,9}$/.test(raw)&&Number(raw)>0)&&!GBGCustomerDocument.valid(raw)){status('Informe CPF/CNPJ ou Código ERP.',true);return;}
     if(title&&!/^[A-Za-z0-9/._-]{1,15}$/.test(title)){status('Informe o título com até 15 letras, números ou separadores / - . _.',true);return;}
     if(nf&&(!/^\d{1,9}$/.test(nf)||Number(nf)===0)){status('Informe o número exato da nota fiscal, com até 9 dígitos.',true);return;}
     const invoice=nf?String(Number(nf)):'';
@@ -4042,7 +4046,7 @@ function createGbgBoletoView(config){
     overlay.innerHTML='<div class="gbg-home-card"><div class="gbg-home-bar"><h1>GLOBALGEN</h1><button type="button" data-inicio>Início</button></div>'+
       '<div class="gbg-boleto-heading"><img src="icons/gbg-boletos.svg" width="48" height="48" alt=""><h2 class="gbg-doc-title">Boletos — segunda via</h2></div>'+
       '<p>Consulte o cliente e, se desejar, informe o título ou a nota fiscal.</p>'+
-      '<form class="gbg-nf-search"><label>CPF/CNPJ ou Código ERP<input data-cliente inputmode="numeric" maxlength="18" autocomplete="off" required></label>'+
+      '<form class="gbg-nf-search"><label>CPF/CNPJ ou Código ERP<input data-cliente inputmode="text" autocapitalize="characters" maxlength="18" autocomplete="off" required></label>'+
       '<label>Título (opcional)<input data-titulo maxlength="15" autocomplete="off" placeholder="Número exato do título"></label>'+
       '<label>Nota Fiscal (opcional)<input data-nota inputmode="numeric" maxlength="9" autocomplete="off" placeholder="Número exato da NF"></label><button type="submit" data-consultar>Consultar</button></form>'+
       '<div data-clientes class="gbg-nf-options"></div><div data-status class="gbg-nf-status" role="status" aria-live="polite"></div><div data-lotes></div><div data-lista></div><button type="button" data-proxima hidden>Carregar mais</button>'+
@@ -4163,6 +4167,19 @@ window.GbgDocumentsView=createGbgDocumentsView({user:()=>_authUser,enter:entrarA
   }
 })(globalThis);
 
+</script>
+<script src="customer-pending.js"></script>
+<script>
+function startCustomerPending(){
+ if(!window.firebase?.apps?.length)return setTimeout(startCustomerPending,1000);
+ window.gbgCustomerPending=GBGCustomerPending.start({api:(...args)=>apiV5(...args),auth:()=>firebase.auth(),open:async item=>{
+ const result=await(await apiV5('/budgets/by-number/'+encodeURIComponent(item.number))).json();
+        await carregarTabelaPrecos(result.data.versaoTabelaPrecos||'legacy-v61');
+        await carregarBonificacoes(result.data.versaoBonificacao||'legacy-bonif-v61');
+        carregarOrcamentoNoEstado(result.id,result.data);sid='resumo';render();
+ }});
+}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',startCustomerPending,{once:true});else startCustomerPending();
 </script>
 </body>
 </html>

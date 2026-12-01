@@ -57,8 +57,8 @@ function createGbgBoletoView(config){
     }
   }
   async function load(more=false){
-    const raw=overlay.querySelector('[data-cliente]').value.trim(),digits=raw.replace(/\D/g,''),title=overlay.querySelector('[data-titulo]').value.trim(),nf=overlay.querySelector('[data-nota]').value.trim();
-    if(!(/^\d{1,9}$/.test(raw)&&Number(raw)>0)&&!(/^[\d./\s-]+$/.test(raw)&&[11,14].includes(digits.length))){status('Informe CPF/CNPJ ou Código ERP.',true);return;}
+    const raw=overlay.querySelector('[data-cliente]').value.trim(),digits=GBGCustomerDocument.normalize(raw),title=overlay.querySelector('[data-titulo]').value.trim(),nf=overlay.querySelector('[data-nota]').value.trim();
+    if(!(/^\d{1,9}$/.test(raw)&&Number(raw)>0)&&!GBGCustomerDocument.valid(raw)){status('Informe CPF/CNPJ ou Código ERP.',true);return;}
     if(title&&!/^[A-Za-z0-9/._-]{1,15}$/.test(title)){status('Informe o título com até 15 letras, números ou separadores / - . _.',true);return;}
     if(nf&&(!/^\d{1,9}$/.test(nf)||Number(nf)===0)){status('Informe o número exato da nota fiscal, com até 9 dígitos.',true);return;}
     const invoice=nf?String(Number(nf)):'';
@@ -120,7 +120,7 @@ function createGbgBoletoView(config){
     overlay.innerHTML='<div class="gbg-home-card"><div class="gbg-home-bar"><h1>GLOBALGEN</h1><button type="button" data-inicio>Início</button></div>'+
       '<div class="gbg-boleto-heading"><img src="icons/gbg-boletos.svg" width="48" height="48" alt=""><h2 class="gbg-doc-title">Boletos — segunda via</h2></div>'+
       '<p>Consulte o cliente e, se desejar, informe o título ou a nota fiscal.</p>'+
-      '<form class="gbg-nf-search"><label>CPF/CNPJ ou Código ERP<input data-cliente inputmode="numeric" maxlength="18" autocomplete="off" required></label>'+
+      '<form class="gbg-nf-search"><label>CPF/CNPJ ou Código ERP<input data-cliente inputmode="text" autocapitalize="characters" maxlength="18" autocomplete="off" required></label>'+
       '<label>Título (opcional)<input data-titulo maxlength="15" autocomplete="off" placeholder="Número exato do título"></label>'+
       '<label>Nota Fiscal (opcional)<input data-nota inputmode="numeric" maxlength="9" autocomplete="off" placeholder="Número exato da NF"></label><button type="submit" data-consultar>Consultar</button></form>'+
       '<div data-clientes class="gbg-nf-options"></div><div data-status class="gbg-nf-status" role="status" aria-live="polite"></div><div data-lotes></div><div data-lista></div><button type="button" data-proxima hidden>Carregar mais</button>'+
